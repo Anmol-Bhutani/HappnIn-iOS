@@ -6,17 +6,69 @@
 //
 
 import UIKit
+import Supabase
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
 
-
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
-        // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
-        // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
-        // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
-        guard let _ = (scene as? UIWindowScene) else { return }
+        guard let windowScene = (scene as? UIWindowScene) else { return }
+
+        let window = UIWindow(windowScene: windowScene)
+        self.window = window
+        
+        // Force light mode - ignore system dark mode settings
+        if #available(iOS 13.0, *) {
+            window.overrideUserInterfaceStyle = .light
+        }
+
+        // Show a launch placeholder while we check the session
+        let storyboard = UIStoryboard(name: "Main", bundle: nil)
+        if let initialVC = storyboard.instantiateInitialViewController() {
+            window.rootViewController = initialVC
+        }
+        window.makeKeyAndVisible()
+
+        // Check Supabase session asynchronously
+        Task {
+            await checkSessionAndNavigate()
+        }
+    }
+
+    // MARK: - Session Check
+
+    private func checkSessionAndNavigate() async {
+        do {
+            // Attempt to restore a valid session from disk.
+            // This throws if no session exists or it couldn't be refreshed.
+            let session = try await SupabaseManager.shared.client.auth.session
+
+            // Valid session found — get role and navigate directly to home
+            let role = UserDefaults.standard.string(forKey: "userRole") ?? session.user.userMetadata["role"]?.stringValue ?? "user"
+
+            await MainActor.run {
+                navigateToHome(role: role)
+            }
+        } catch {
+            // No valid session — stay on the initial (Role Selection) screen
+            print("ℹ️ No active session: \(error.localizedDescription)")
+        }
+    }
+
+    func navigateToHome(role: String) {
+        guard let window else { return }
+        let storyboard = UIStoryboard(name: "Main", bundle: nil)
+
+        let destinationID = (role == "organiser") ? "OrganiserHome-01-ID" : "UserHome-01-ID"
+        guard let homeVC = storyboard.instantiateViewController(withIdentifier: destinationID) as? UIViewController else { return }
+
+        let nav = UINavigationController(rootViewController: homeVC)
+        nav.setNavigationBarHidden(true, animated: false)
+
+        UIView.transition(with: window, duration: 0.35, options: .transitionCrossDissolve) {
+            window.rootViewController = nav
+        }
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {

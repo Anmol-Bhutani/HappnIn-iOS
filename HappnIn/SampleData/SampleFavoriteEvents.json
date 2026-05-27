@@ -1,0 +1,21 @@
+[
+  {
+    "eventId": "EV001",
+    "eventName": "Tri-City Music Fest",
+    "eventDate": "2025-12-15T18:00:00Z",
+    "eventTime": "18:00",
+    "eventLocation": "Central Park Arena",
+    "organiserName": "MusicTribe",
+    "isFavorite": true
+  },
+  {
+    "eventId": "EV003",
+    "eventName": "Comedy Night",
+    "eventDate": "2026-01-26T16:00:00Z",
+    "eventTime": "16:00",
+    "eventLocation": "City Auditorium",
+    "organiserName": "TheJokeFactory",
+    "isFavorite": true
+  }
+]
+

@@ -1,0 +1,9 @@
+{
+  "fullName": "Sehaj Kapoor",
+  "emailAddress": "sehaj.kapoor@example.com",
+  "phoneNumber": "9123456780",
+  "password": "Organiser@123",
+  "confirmPassword": "Organiser@123",
+  "userType": "organiser"
+}
+

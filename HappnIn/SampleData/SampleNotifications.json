@@ -1,0 +1,30 @@
+[
+  {
+    "notificationId": "NT001",
+    "eventId": "EV001",
+    "notificationTitle": "Booking Confirmed",
+    "notificationMessage": "Your tickets for Tri-City Music Fest are confirmed.",
+    "notificationTime": "2025-12-01T09:30:00Z",
+    "isRead": false,
+    "notificationType": "Booking Confirmed"
+  },
+  {
+    "notificationId": "NT002",
+    "eventId": "EV002",
+    "notificationTitle": "Ticket Ready",
+    "notificationMessage": "Download your Art & Craft Fair e-ticket.",
+    "notificationTime": "2026-03-01T08:00:00Z",
+    "isRead": false,
+    "notificationType": "Ticket Ready"
+  },
+  {
+    "notificationId": "NT003",
+    "eventId": "EV003",
+    "notificationTitle": "Event Reminder",
+    "notificationMessage": "Comedy Night starts today at 4 PM.",
+    "notificationTime": "2026-01-26T08:30:00Z",
+    "isRead": true,
+    "notificationType": "Event Reminder"
+  }
+]
+

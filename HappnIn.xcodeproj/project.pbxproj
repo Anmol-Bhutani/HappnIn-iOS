@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		665BD09C2F9500B900F99660 /* CashfreePG in Frameworks */ = {isa = PBXBuildFile; productRef = 665BD09B2F9500B900F99660 /* CashfreePG */; };
+		665BD09E2F9500BA00F99661 /* CashfreePGCoreSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 665BD09D2F9500BA00F99661 /* CashfreePGCoreSDK */; };
+		665BD0A02F9500BB00F99662 /* CashfreePGUISDK in Frameworks */ = {isa = PBXBuildFile; productRef = 665BD09F2F9500BB00F99662 /* CashfreePGUISDK */; };
+		665BD0A22F9500BC00F99663 /* CFNetworkSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 665BD0A12F9500BC00F99663 /* CFNetworkSDK */; };
+		665BD0A42F9500BD00F99664 /* CashfreeAnalyticsSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 665BD0A32F9500BD00F99664 /* CashfreeAnalyticsSDK */; };
+		E37FD9E72F63307F000F02A8 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = E37FD9E62F63307F000F02A8 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		66CDF3272ECF9B000088CC39 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +74,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				665BD09C2F9500B900F99660 /* CashfreePG in Frameworks */,
+				665BD09E2F9500BA00F99661 /* CashfreePGCoreSDK in Frameworks */,
+				665BD0A02F9500BB00F99662 /* CashfreePGUISDK in Frameworks */,
+				665BD0A22F9500BC00F99663 /* CFNetworkSDK in Frameworks */,
+				665BD0A42F9500BD00F99664 /* CashfreeAnalyticsSDK in Frameworks */,
+				E37FD9E72F63307F000F02A8 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,6 +106,7 @@
 				66CDF3122ECF9AFD0088CC39 /* HappnIn */,
 				66CDF3292ECF9B000088CC39 /* HappnInTests */,
 				66CDF3332ECF9B000088CC39 /* HappnInUITests */,
+				E37FD9E52F63307F000F02A8 /* Frameworks */,
 				66CDF3112ECF9AFD0088CC39 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +119,13 @@
 				66CDF3302ECF9B000088CC39 /* HappnInUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E37FD9E52F63307F000F02A8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +148,12 @@
 			);
 			name = HappnIn;
 			packageProductDependencies = (
+				E37FD9E62F63307F000F02A8 /* Supabase */,
+				665BD09B2F9500B900F99660 /* CashfreePG */,
+				665BD09D2F9500BA00F99661 /* CashfreePGCoreSDK */,
+				665BD09F2F9500BB00F99662 /* CashfreePGUISDK */,
+				665BD0A12F9500BC00F99663 /* CFNetworkSDK */,
+				665BD0A32F9500BD00F99664 /* CashfreeAnalyticsSDK */,
 			);
 			productName = HappnIn;
 			productReference = 66CDF3102ECF9AFD0088CC39 /* HappnIn.app */;
@@ -208,6 +237,10 @@
 			);
 			mainGroup = 66CDF3072ECF9AFD0088CC39;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E37FD9E42F632F7D000F02A8 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 66CDF3112ECF9AFD0088CC39 /* Products */;
 			projectDirPath = "";
@@ -287,10 +320,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K44AMC48AR;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = HappnIn/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to upload event posters";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library to upload event posters";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -301,8 +338,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "Anmol-Bhutani.HappnIn";
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = anmoll.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -320,8 +359,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K44AMC48AR;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = HappnIn/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to upload event posters";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photo library to upload event posters";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -332,7 +374,8 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "Anmol-Bhutani.HappnIn";
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = anmoll.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -583,6 +626,58 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/cashfree/core-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.3.0;
+			};
+		};
+		E37FD9E42F632F7D000F02A8 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		665BD09B2F9500B900F99660 /* CashfreePG */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */;
+			productName = CashfreePG;
+		};
+		665BD09D2F9500BA00F99661 /* CashfreePGCoreSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */;
+			productName = CashfreePGCoreSDK;
+		};
+		665BD09F2F9500BB00F99662 /* CashfreePGUISDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */;
+			productName = CashfreePGUISDK;
+		};
+		665BD0A12F9500BC00F99663 /* CFNetworkSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */;
+			productName = CFNetworkSDK;
+		};
+		665BD0A32F9500BD00F99664 /* CashfreeAnalyticsSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 665BD09A2F94FF4300F99660 /* XCRemoteSwiftPackageReference "core-ios-sdk" */;
+			productName = CashfreeAnalyticsSDK;
+		};
+		E37FD9E62F63307F000F02A8 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E37FD9E42F632F7D000F02A8 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 66CDF3082ECF9AFD0088CC39 /* Project object */;
 }

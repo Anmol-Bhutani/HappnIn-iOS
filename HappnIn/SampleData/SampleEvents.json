@@ -1,0 +1,39 @@
+[
+  {
+    "eventId": "EV001",
+    "eventName": "Tri-City Music Fest",
+    "organiserName": "MusicTribe",
+    "eventDate": "2025-12-15T18:00:00Z",
+    "eventTime": "18:00",
+    "eventLocation": "Central Park Arena",
+    "eventCategory": "Music",
+    "ticketPrice": 1500,
+    "isFavorite": false,
+    "eventDescription": "A high-energy celebration featuring the best DJs from three cities."
+  },
+  {
+    "eventId": "EV002",
+    "eventName": "Art & Craft Fair",
+    "organiserName": "CreativeHands",
+    "eventDate": "2026-03-21T11:00:00Z",
+    "eventTime": "11:00",
+    "eventLocation": "Multi Complex",
+    "eventCategory": "Art",
+    "ticketPrice": 600,
+    "isFavorite": false,
+    "eventDescription": "Explore handmade art pieces, workshops, and creative stalls."
+  },
+  {
+    "eventId": "EV003",
+    "eventName": "Comedy Night",
+    "organiserName": "TheJokeFactory",
+    "eventDate": "2026-01-26T16:00:00Z",
+    "eventTime": "16:00",
+    "eventLocation": "City Auditorium",
+    "eventCategory": "All",
+    "ticketPrice": 900,
+    "isFavorite": false,
+    "eventDescription": "Enjoy an evening packed with stand-up acts from top comedians."
+  }
+]
+

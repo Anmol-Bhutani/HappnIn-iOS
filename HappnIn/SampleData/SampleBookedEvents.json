@@ -1,0 +1,82 @@
+{
+  "bookedEvents": [
+    {
+      "eventId": "EV1001",
+      "eventName": "Tri-City Music Fest",
+      "eventDate": "Dec 15, 2025 • 18:00",
+      "eventLocation": "Central Park Arena",
+      "bookingId": "TKT-2025-001",
+      "ticketType": "VIP",
+      "numberOfTickets": 2,
+      "totalPrice": 2000,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1002",
+      "eventName": "Comedy Night",
+      "eventDate": "Jan 26, 2026 • 16:00",
+      "eventLocation": "City Auditorium",
+      "bookingId": "TKT-2026-002",
+      "ticketType": "General",
+      "numberOfTickets": 1,
+      "totalPrice": 2500,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1003",
+      "eventName": "Art & Craft Fair",
+      "eventDate": "Mar 21, 2026 • 11:00",
+      "eventLocation": "Multi Complex",
+      "bookingId": "TKT-2025-106",
+      "ticketType": "General",
+      "numberOfTickets": 3,
+      "totalPrice": 3500,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1004",
+      "eventName": "Ride Rush",
+      "eventDate": "Oct 10, 2025 • 13:00",
+      "eventLocation": "Wankhed Stadium",
+      "bookingId": "TKT-2025-091",
+      "ticketType": "VIP",
+      "numberOfTickets": 1,
+      "totalPrice": 3000,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1005",
+      "eventName": "Tomato Throwing Fest",
+      "eventDate": "May 17, 2026 • 10:00",
+      "eventLocation": "Valencia Garden",
+      "bookingId": "TKT-2025-021",
+      "ticketType": "General",
+      "numberOfTickets": 10,
+      "totalPrice": 10000,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1006",
+      "eventName": "Film & Media Fest",
+      "eventDate": "Mar 13, 2025 • 17:00",
+      "eventLocation": "City Park Arena",
+      "bookingId": "TKT-2025-131",
+      "ticketType": "VIP",
+      "numberOfTickets": 2,
+      "totalPrice": 4000,
+      "image": "party"
+    },
+    {
+      "eventId": "EV1007",
+      "eventName": "Famous Mask Fest",
+      "eventDate": "Feb 25, 2025 • 09:00",
+      "eventLocation": "Carnival Ground",
+      "bookingId": "TKT-2026-002",
+      "ticketType": "General",
+      "numberOfTickets": 12,
+      "totalPrice": 14500,
+      "image": "party"
+    }
+  ]
+}
+

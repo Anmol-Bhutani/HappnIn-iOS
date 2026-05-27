@@ -1,0 +1,51 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+!HappnIn.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Secrets & local env (never commit)
+.env
+.env.*
+*.pem
+secrets.json
+
+# Supabase CLI temp
+supabase/.temp/
+
+# Backup / duplicate files
+*.bak
+* 2.swift
+* 2.storyboard
+
+# Python utility scripts (local only)
+update_plist.py
+
+# Cursor / IDE
+.cursor/
+*.code-workspace
+
+# Agent transcripts
+agent-transcripts/
